@@ -1,2 +1,2 @@
-# E-Commerce-Sales-Analysis-Dashboard
-Built a Power BI sales dashboard using 1,500+ e-commerce orders, tracking key metrics including sales amount, profit, and quantity across product categories and sub-categories.
+# Ecommerce_Sales_Dashboard
+Created an interactive Power BI dashboard for real-time ecommerce sales analysis, empowering data-driven decisions.
